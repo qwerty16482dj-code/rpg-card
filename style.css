@@ -1,0 +1,114 @@
+:root {
+  /* ТЕМА 1: CYBERPUNK (По умолчанию) */
+  --bg: #0b0d17;
+  --card-bg: #15192b;
+  --text: #e0e6ed;
+  --accent: #00f2ff; /* Неоновый голубой */
+  --secondary: #7000ff; /* Неоновый фиолетовый */
+  --border: 1px solid rgba(0, 242, 255, 0.3);
+  --font: 'Courier New', monospace;
+}
+
+[data-theme="light"] {
+  /* ТЕМА 2: FANTASY (Светлая) */
+  --bg: #f4f1ea;
+  --card-bg: #ffffff;
+  --text: #2d2a26;
+  --accent: #d4af37; /* Золотой */
+  --secondary: #8b4513; /* Коричневый */
+  --border: 2px solid #d4af37;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+  transition: 0.3s;
+}
+
+.card {
+  background: var(--card-bg);
+  width: 90%;
+  max-width: 400px;
+  padding: 20px;
+  border-radius: 12px;
+  border: var(--border);
+  box-shadow: 0 0 20px rgba(0,0,0,0.5);
+  position: relative;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+h1 { margin: 0; text-transform: uppercase; text-shadow: 0 0 5px var(--accent); }
+
+.badge {
+  background: var(--secondary);
+  color: white;
+  padding: 2px 8px;
+  font-size: 0.8rem;
+  border-radius: 4px;
+}
+
+.xp-bar {
+  height: 6px;
+  background: rgba(255,255,255,0.1);
+  margin: 10px 0 20px;
+  border-radius: 3px;
+}
+.xp-fill {
+  height: 100%;
+  background: var(--accent);
+  box-shadow: 0 0 10px var(--accent);
+}
+
+.main-grid { display: flex; gap: 15px; margin-bottom: 20px; }
+
+.avatar-container img {
+  width: 120px;
+  height: 120px;
+  border: 2px solid var(--accent);
+  border-radius: 8px;
+  transition: transform 0.3s;
+}
+.avatar-container img:hover { transform: scale(1.05) rotate(-2deg); }
+
+#stats-list { padding: 0; margin: 0; width: 100%; }
+#stats-list li {
+  list-style: none;
+  display: flex;
+  justify-content: space-between;
+  padding: 5px 0;
+  border-bottom: 1px dashed rgba(128,128,128,0.3);
+}
+
+.inv-grid { display: flex; flex-wrap: wrap; gap: 5px; }
+.inv-item {
+  background: rgba(255,255,255,0.05);
+  padding: 5px 10px;
+  border: 1px solid transparent;
+  cursor: pointer;
+  font-size: 0.85rem;
+}
+.inv-item:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.btn-theme {
+  position: absolute;
+  top: 10px; right: 10px;
+  background: none; border: 1px solid var(--text);
+  color: var(--text);
+  cursor: pointer;
+  padding: 5px 10px;
+  border-radius: 20px;
+}

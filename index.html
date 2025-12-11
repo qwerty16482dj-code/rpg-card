@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>RPG Hero Card</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <button id="theme-toggle" class="btn-theme">🌙 / ☀️</button>
+
+    <div class="card">
+      <div class="header">
+        <div>
+          <h1 id="char-name">Загрузка...</h1>
+          <span id="char-class" class="badge">...</span>
+        </div>
+        <div class="level-box">
+          <span>LVL</span>
+          <span id="char-level" class="lvl-num">0</span>
+        </div>
+      </div>
+
+      <div class="xp-bar">
+        <div class="xp-fill" style="width: 75%"></div>
+      </div>
+
+      <div class="main-grid">
+        <div class="avatar-container">
+          <img src="https://api.dicebear.com/9.x/bottts-neutral/svg?seed=Kael" id="char-img" alt="Hero">
+        </div>
+
+        <div class="stats-container">
+          <h3>ХАРАКТЕРИСТИКИ</h3>
+          <ul id="stats-list"></ul>
+        </div>
+      </div>
+
+      <div class="inventory-section">
+        <h3>ИНВЕНТАРЬ</h3>
+        <div id="inventory-list" class="inv-grid"></div>
+      </div>
+
+      <div class="bio-section">
+        <h3>ДОСЬЕ</h3>
+        <p id="char-bio">...</p>
+      </div>
+    </div>
+
+    <script type="module" src="/main.js"></script>
+  </body>
+</html>
